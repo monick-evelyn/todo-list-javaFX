@@ -1,0 +1,68 @@
+.painel {
+    -fx-padding: 28;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, #26345555, 30, 0.14, 0, 10);
+}
+
+.titulo {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #182742;
+}
+
+.resumo {
+    -fx-text-fill: #52617a;
+}
+
+.painel .text-field, .painel .button {
+    -fx-min-height: 38;
+}
+
+.painel .list-view {
+    -fx-background-color: #f6f8fc;
+    -fx-border-color: #dce4f1;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 6;
+}
+
+.painel .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 3 4;
+}
+
+.painel .list-cell:filled .linha {
+    -fx-padding: 9 12;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e3eaf4;
+    -fx-border-radius: 8;
+}
+
+.painel .list-cell:filled:selected .linha {
+    -fx-background-color: #eaf3ff;
+    -fx-border-color: #82aef7;
+}
+
+.vazio-titulo {
+    -fx-text-fill: #263957;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.tarefa {
+    -fx-text-fill: #182742;
+}
+
+.tarefa:concluida {
+    -fx-text-fill: #52617a;
+}
+
+.tarefa:concluida .text {
+    -fx-strikethrough: true;
+}
+
+.mensagem {
+    -fx-text-fill: #a02438;
+}
